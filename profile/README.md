@@ -26,6 +26,16 @@ The last command reproduces an intentional failure, retries the test and verifie
 | [GitHub Actions](https://github.com/TestImprint/actions) | Upload JUnit or JSON results from a CI job and check the verdict of a saved suite. |
 | [JavaScript packages](https://github.com/TestImprint/testimprint-javascript) | Install the CLI, TypeScript SDK or Playwright reporter. |
 
+### Install from npm
+
+For Node.js 22 or later, choose the [CLI](https://www.npmjs.com/package/@testimprint-dev/cli), [SDK](https://www.npmjs.com/package/@testimprint-dev/sdk), or [Playwright reporter](https://www.npmjs.com/package/testimprint-playwright).
+
+```sh
+npm install --save-dev @testimprint-dev/cli
+npm install @testimprint-dev/sdk
+npm install --save-dev testimprint-playwright
+```
+
 ## Inside a workspace
 
 [![TestImprint dashboard with sample test results and release activity](https://testimprint.com/assets/tour-v1/dashboard-light-desktop.webp)](https://testimprint.com/features)
