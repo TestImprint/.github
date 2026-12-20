@@ -36,6 +36,18 @@ npm install @testimprint-dev/sdk
 npm install --save-dev testimprint-playwright
 ```
 
+## Developer previews
+
+Try each of these MIT-licensed previews with sample data before connecting a workspace.
+
+| Question | Start here | What to look for |
+| --- | --- | --- |
+| What would change if we moved our Qase cases? | [Migration preview](https://github.com/TestImprint/migrate/releases/tag/v0.1.0) | Review the local field mapping for nested suites, repeated titles and unsupported attachments. |
+| Did a Python test pass on its first attempt? | [pytest reporter](https://github.com/TestImprint/testimprint-python/releases/tag/v0.1.0) | See retries, expected failures and worker assignments in a single local report. |
+| Why did the release gate fail after a passing retry? | [Read-only MCP server](https://github.com/TestImprint/mcp-server/releases/tag/v0.1.0) | Run the demo without a model. Inspect the failed checks and links to the original and effective attempts. |
+
+[Support and pilot feedback](https://github.com/TestImprint/.github/blob/main/SUPPORT.md) · [Workspace access](https://testimprint.com/)
+
 ## Inside a workspace
 
 [![TestImprint dashboard with sample test results and release activity](https://testimprint.com/assets/tour-v1/dashboard-light-desktop.webp)](https://testimprint.com/features)
