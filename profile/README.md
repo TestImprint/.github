@@ -1,8 +1,22 @@
 # TestImprint
 
-Plan test cases, bring in results from CI, and review failed checks before a release.
+[**TestImprint**](https://github.com/TestImprint/platform) is an open-source workspace for manual test cases, browser and API automation, CI reports and release decisions.
 
-[Explore TestImprint](https://testimprint.com/features) · [Request beta access](https://testimprint.com/) · [Sign in](https://app.testimprint.com/signin)
+[Self-host for free](https://github.com/TestImprint/platform#quick-start) · [Request a Cloud invite](https://testimprint.com/) · [Explore features](https://testimprint.com/features) · [Sign in](https://app.testimprint.com/signin)
+
+## Run TestImprint on your machine
+
+Use Docker Compose 2.24 or newer. The first build downloads the dependencies and browsers.
+
+```sh
+git clone https://github.com/TestImprint/platform.git
+cd platform
+docker compose up -d --build --wait
+```
+
+Open [localhost:3001/signup](http://localhost:3001/signup) and create a local workspace. Self-hosting has no seat fees and needs no Cloud account. Keep the default install private because anyone who can reach it can sign up. See the [operator guide](https://github.com/TestImprint/platform/blob/main/docs/operations.md) for backups and upgrades.
+
+Prefer managed hosting? [TestImprint Cloud](https://testimprint.com/#pricing) is free during the invite-only beta. We host the app and database. Your team runs browser tests on a private connector you control.
 
 ## Try the checkout example
 
@@ -52,4 +66,4 @@ Try each of these MIT-licensed previews with sample data before connecting a wor
 
 [![TestImprint dashboard with sample test results and release activity](https://testimprint.com/assets/tour-v1/dashboard-light-desktop.webp)](https://testimprint.com/features)
 
-TestImprint Cloud is in private beta. The public tools and examples are MIT licensed. When opening issues, use synthetic data and remove credentials and private test logs.
+The [platform](https://github.com/TestImprint/platform/blob/main/LICENSE) uses AGPL-3.0-only. The developer tools and examples use MIT. When opening issues, use synthetic data and remove credentials and private test logs.
